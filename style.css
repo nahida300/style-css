@@ -3,11 +3,12 @@
    margin: 0;
    padding: 0; 
 }
-h1{
-color: brown;
+body{
+color:palevioletred;
 font-family: "Saira",sans-serif;
 background-color: antiquewhite;
 padding-left: 34%;
+padding-bottom: 50%;
 }
 {
 
