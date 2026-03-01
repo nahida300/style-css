@@ -9,7 +9,51 @@ font-family: "Saira",sans-serif;
 background-color: antiquewhite;
 padding-left: 34%;
 padding-bottom: 50%;
-}
-{
 
 }
+.mainbox h2{
+    width: 300px; ;
+    height:400px ;
+    background-color: blue;
+    border: 2px,solid;
+    margin: 50px auto ;
+    border-radius: 25px 50px;
+    transition: 50px;
+    padding: 10px;
+    overflow: hidden;
+    }
+    .mainbox:hover{
+        border-radius: 5px;
+
+    }
+    .mainbox{
+        width:fit-content;
+        margin: auto;
+        border: bisque;
+        padding: 3px 8px;
+        border-radius: 25px;
+        font-size: 15px;
+        .mainbox img{
+            width: 100px;
+            height:100px ;
+            display: 20px auto ;
+            margin:20px ;
+            border-radius: 50%;
+            border: 2px solid;
+        }
+        .table{
+            margin: auto;
+        }
+        .contentbox{
+            width:100px ;
+            border: 2px solid;
+            text-align: center;
+            font-size: 12px;
+            margin-top: 50px;
+
+        }
+
+    
+
+
+    }
